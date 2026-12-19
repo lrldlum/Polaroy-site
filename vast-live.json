@@ -2,9 +2,9 @@
   "machine_id": 156929,
   "listing_url": "https://cloud.vast.ai/create/?machineId=156929&isOfferVerified=false&isOfferAvailable=false",
   "price_per_hour": 0.8266666666666667,
-  "reliability": 0.9962147,
+  "reliability": 0.9962383,
   "tflops": 107.58143999999999,
-  "dlperf": 199.37790651,
+  "dlperf": 199.377767653,
   "gpu_name": "RTX 5090",
   "gpu_ram_mb": 32607,
   "cpu_name": "AMD Ryzen 9 9950X3D 16-Core Processor",
@@ -12,12 +12,12 @@
   "ram_mb": 61881,
   "disk_gb": 1506.0,
   "disk_name": "XPG MARS 980 PRO",
-  "inet_up_mbps": 2179.6,
-  "inet_down_mbps": 2238.9,
+  "inet_up_mbps": 2184.3,
+  "inet_down_mbps": 2236.1,
   "listing_end": "2027-01-09T02:27:59+00:00",
-  "duration_seconds": 1819339.8470320702,
+  "duration_seconds": 1798673.1949427128,
   "rentable": false,
   "rented": false,
   "availability": "Currently rented",
-  "last_updated": "2026-12-19T01:05:39+00:00"
+  "last_updated": "2026-12-19T06:50:05+00:00"
 }
