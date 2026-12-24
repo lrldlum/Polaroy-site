@@ -2,9 +2,9 @@
   "machine_id": 156929,
   "listing_url": "https://cloud.vast.ai/create/?machineId=156929&isOfferVerified=false&isOfferAvailable=false",
   "price_per_hour": 0.8266666666666667,
-  "reliability": 0.996628,
+  "reliability": 0.9966407,
   "tflops": 107.58143999999999,
-  "dlperf": 199.37755189,
+  "dlperf": 199.377342655,
   "gpu_name": "RTX 5090",
   "gpu_ram_mb": 32607,
   "cpu_name": "AMD Ryzen 9 9950X3D 16-Core Processor",
@@ -15,9 +15,9 @@
   "inet_up_mbps": 2217.4,
   "inet_down_mbps": 2226.3,
   "listing_end": "2027-01-09T02:27:59+00:00",
-  "duration_seconds": 1395820.0644154549,
+  "duration_seconds": 1380191.0575213432,
   "rentable": false,
   "rented": false,
   "availability": "Currently rented",
-  "last_updated": "2026-12-23T22:44:18+00:00"
+  "last_updated": "2026-12-24T03:04:48+00:00"
 }
