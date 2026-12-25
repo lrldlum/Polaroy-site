@@ -2,7 +2,7 @@
   "machine_id": 156929,
   "listing_url": "https://cloud.vast.ai/create/?machineId=156929&isOfferVerified=false&isOfferAvailable=false",
   "price_per_hour": 0.8266666666666667,
-  "reliability": 0.9967137,
+  "reliability": 0.9967342,
   "tflops": 107.58143999999999,
   "dlperf": 199.37743517200002,
   "gpu_name": "RTX 5090",
@@ -12,12 +12,12 @@
   "ram_mb": 61881,
   "disk_gb": 1505.0,
   "disk_name": "XPG MARS 980 PRO",
-  "inet_up_mbps": 2155.5,
-  "inet_down_mbps": 2219.4,
+  "inet_up_mbps": 2166.1,
+  "inet_down_mbps": 2217.8,
   "listing_end": "2027-01-09T02:27:59+00:00",
-  "duration_seconds": 1294284.2887272835,
+  "duration_seconds": 1268223.430932045,
   "rentable": false,
   "rented": false,
   "availability": "Currently rented",
-  "last_updated": "2026-12-25T02:56:34+00:00"
+  "last_updated": "2026-12-25T10:10:55+00:00"
 }
